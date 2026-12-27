@@ -1,0 +1,20 @@
+#include <vector>
+using namespace std;
+
+class Solution {
+public:
+    vector<int> twoSum(vector<int>& nums, int target) {
+        vector<int> results;
+        for (int i = 0; i < size(nums); i++) {
+            for (int j = i+1; j < size(nums); j++) {
+                if (nums[i] + nums[j] == target) {
+                    results.push_back(i);
+                    results.push_back(j);
+                    return results;
+                } 
+            }
+        }
+
+        return results;
+    }
+};
